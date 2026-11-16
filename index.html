@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="QuantTraceLab is an early local prototype for examining how historical market-data revisions flow through configured quantitative research features, signals and decisions.">
+<title>QuantTraceLab — Vendor Refresh Impact Gate</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2d;--text:#eef3ff;--muted:#aab6ce;--line:#283550;--accent:#8de0c0;--blue:#91baff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:auto;padding:64px 24px 80px}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.hero{padding:54px 0 44px}.hero h1{font-size:clamp(2.7rem,7vw,5.3rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}.hero p{max-width:760px;color:var(--muted);font-size:1.2rem}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--blue);font-size:.86rem;margin:12px 8px 0 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0 46px}.card{background:linear-gradient(145deg,#17233a,var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}.card h3{margin:0 0 8px}.card p,.muted{color:var(--muted)}h2{font-size:1.8rem;letter-spacing:-.025em;margin-top:48px}.flow{border-left:2px solid #426b79;padding:4px 0 4px 22px;margin:20px 0;color:var(--muted)}.flow strong{color:var(--text)}.notice{background:#171f31;border:1px solid #46516a;border-radius:16px;padding:20px;margin:28px 0}.notice strong{color:var(--accent)}a{color:var(--blue)}footer{border-top:1px solid var(--line);margin-top:60px;padding-top:22px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Vendor Refresh Impact Gate</div>
+<section class="hero">
+<span class="tag">Early research prototype</span><span class="tag">Local-first</span><span class="tag">Synthetic examples</span>
+<h1>When market data changes,<br>what changes downstream?</h1>
+<p>QuantTraceLab explores how historical data revisions can affect configured quantitative research features, signals and strategy decisions — and makes the path of those changes easier to inspect.</p>
+</section>
+<h2>The problem we are exploring</h2>
+<p class="muted">A historical price or volume value can be revised after it was first published. Researchers may need to understand whether that correction changes derived features, threshold signals or a strategy decision. QuantTraceLab is being built to make that impact review more explicit and repeatable.</p>
+<div class="grid">
+<article class="card"><h3>Compare snapshots</h3><p>Compare original and revised CSV snapshots, identifying revised, added and deleted records by symbol, date and field.</p></article>
+<article class="card"><h3>Trace configured logic</h3><p>Evaluate an explicitly declared dependency graph across supported rolling-mean, threshold, AND/OR and action nodes.</p></article>
+<article class="card"><h3>Inspect the impact</h3><p>Generate JSON and self-contained HTML reports showing changed inputs, downstream values and example decision changes.</p></article>
+<article class="card"><h3>Replay revisions</h3><p>Apply source-record changes one at a time in a deterministic order and check whether the revised snapshot is reconstructed.</p></article>
+</div>
+<h2>How the prototype works</h2>
+<div class="flow"><strong>1. Original and revised CSV snapshots</strong><br>Provide two snapshots using the documented input format.</div>
+<div class="flow"><strong>2. Declared strategy graph</strong><br>Describe the supported feature and decision dependencies explicitly.</div>
+<div class="flow"><strong>3. Impact analysis and replay</strong><br>Compare outputs, inspect lineage and replay individual record changes.</div>
+<div class="flow"><strong>4. JSON and HTML report</strong><br>Review what changed, what did not, and the prototype's stated limitations.</div>
+<div class="notice"><strong>Important: this is not production software.</strong><br><span class="muted">The current prototype uses deliberately constructed synthetic examples. It is not connected to a live market-data vendor, broker or trading account. It does not inspect arbitrary strategy code, model exchange calendars, or establish causal attribution. It is not a backtester, investment tool or production accuracy guarantee.</span></div>
+<h2>We are looking for practitioner feedback</h2>
+<p class="muted">We want to learn whether historical data-revision impact is a real and recurring problem in quantitative research workflows, whether this approach is understandable, and what it fails to capture. Feedback from quantitative developers and researchers is especially valuable.</p>
+<p class="muted">This is an early research prototype, not a production service. A public source-code release or downloadable evaluation package is not available while licensing, independent review and tester arrangements are being resolved.</p>
+<div class="notice"><strong>Interested in testing or giving feedback?</strong><br><span class="muted">The public feedback channel will open with the website launch. Please do not send confidential market data, credentials, account details or proprietary strategy code.</span></div>
+<p><a href="https://github.com/jiawei971103-design">Project owner's GitHub profile</a></p>
+<footer>QuantTraceLab · Early prototype · No live vendor data · No investment advice</footer>
+</main></body></html>
+
+[executed on device: macbookdebijibendiannao.local (ce6c5e3f-ccc9-4498-8f36-613572d96345)]
