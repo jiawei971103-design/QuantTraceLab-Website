@@ -1,26 +1,34 @@
-# QuantTraceLab public-page release readiness
+# QuantTraceLab public-page release status
 
-Status: NOT PUBLISHED — internal draft only.
+Status: PUBLIC WEBSITE LIVE.
 
-## What has been checked
-- The page parses with Python's built-in HTML parser.
-- It has an English document language, one main heading, and no duplicate HTML IDs.
-- It contains no embedded scripts, images, external fonts, analytics snippets, or third-party assets.
-- The only outbound link is the project owner's GitHub profile.
-- The draft folder contains only README.md and index.html.
-- The local Git working tree was clean at the time of review; there is no Git remote configured.
+## Published destination
+- Repository: https://github.com/jiawei971103-design/QuantTraceLab-Website
+- Visibility: Public
+- Website: https://jiawei971103-design.github.io/QuantTraceLab-Website/
+- Hosting: GitHub Pages, branch `main`, folder `/(root)`.
+- Feedback: https://github.com/jiawei971103-design/QuantTraceLab-Website/issues/1
 
-These are lightweight local checks, not a professional accessibility, legal, privacy, or security audit.
+## Public release boundary
+- This repository contains the static product-information website only.
+- The original research repository remains private.
+- No prototype source code, evaluation ZIP, research notebooks, private datasets, API keys, or personal data are published here.
+- No software license is added. The website content remains under its default copyright; this does not grant rights to the separate prototype source code.
+- The page has no analytics, cookies, mailing list, contact form, or visitor tracking.
+- The page states that examples are synthetic, there is no live vendor connection, and the prototype is not production software.
 
-## Remaining release gates
-1. **Choose a hosting route.** No public repository, hosting project, domain, or deployment currently exists. A separate public repository or static hosting location must be used; the private research repository must remain private.
-2. **Create a useful feedback route.** The current GitHub profile link is not a dedicated feedback channel. Do not publish a personal email address or create a public form without the owner's approval.
-3. **Confirm the public wording.** The page should continue to state that examples are synthetic, there is no live vendor connection, arbitrary strategy code is not inspected, and the prototype is not production software.
-4. **Keep source release separate.** This page does not include source code or the evaluation ZIP. Do not add either until licensing, provenance, security review, and an explicit source-release decision are complete.
-5. **Privacy review before adding collection.** The current static page has no form, analytics, cookies, or visitor tracking code. If any are added, review the data collected, retention, privacy notice, and applicable obligations before launch.
-6. **Owner approval before deployment.** Do not create a public repository, deploy the page, register a domain, publish a contact address, or send invitations without explicit approval of the exact destination and content.
+## Checks completed
+- The public GitHub Pages URL was opened successfully after deployment.
+- The rendered page title and main product copy were visible.
+- The public feedback link resolves to issue #1.
+- The website uses no external scripts, images, fonts, analytics, or third-party assets.
+- The public repository contains only the reviewed static website and its supporting release notes.
 
-## Recommended next action
-Prepare a separate public repository containing only this reviewed static page, but wait for the owner to approve the repository name and creation/publication step. Keep the original research repository and prototype source private.
+## Remaining validation gates
+1. Obtain feedback from 3–5 independent quantitative developers or researchers.
+2. Test with real, appropriately permissioned vendor revision examples; synthetic examples alone do not validate real-world usefulness.
+3. Complete independent security, accessibility, privacy, and licensing reviews before any source-code release or broader data collection.
+4. Evaluate willingness to reuse or pay; no product-market fit, commercial demand, or revenue has been established.
+5. Keep the private research repository private and do not publish source code or evaluation ZIP without a separate explicit release decision.
 
-[executed on device: macbookdebijibendiannao.local (ce6c5e3f-ccc9-4498-8f36-613572d96345)]
+This is a lightweight release record, not a professional legal, security, or accessibility audit.
